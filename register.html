@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlogNest | Register</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <nav class="navbar">
+    <a class="brand" href="index.html">Blog<span>Nest</span></a>
+    <a href="login.html" class="nav-button">Login</a>
+  </nav>
+
+  <main class="auth-wrap">
+    <div class="auth-card">
+      <p class="eyebrow">GET STARTED</p>
+      <h1>Create an account</h1>
+      <p class="muted">Join BlogNest and publish your first story.</p>
+      <form id="registerForm">
+        <label>Full Name<input id="registerName" type="text" required placeholder="Your name"></label>
+        <label>Email<input id="registerEmail" type="email" required placeholder="you@example.com"></label>
+        <label>Password<input id="registerPassword" type="password" minlength="6" required placeholder="Minimum 6 characters"></label>
+        <button class="btn full" type="submit">Create Account</button>
+      </form>
+      <p class="form-note">Already registered? <a href="login.html">Login here</a></p>
+    </div>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>

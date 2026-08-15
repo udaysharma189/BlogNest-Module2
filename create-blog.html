@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlogNest | Create Blog</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="index.html">Blog<span>Nest</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a class="active" href="create-blog.html">Create Blog</a>
+      <a id="authLink" href="login.html">Login</a>
+    </div>
+  </nav>
+
+  <main class="container narrow">
+    <section class="page-title">
+      <p class="eyebrow">PUBLISH A STORY</p>
+      <h1>Create a new blog</h1>
+      <p class="muted">Write something useful, personal or inspiring.</p>
+    </section>
+
+    <form id="blogForm" class="blog-form">
+      <label>Blog Title<input id="blogTitle" type="text" maxlength="100" required placeholder="Enter your blog title"></label>
+      <label>Category
+        <select id="blogCategory" required>
+          <option value="">Choose a category</option>
+          <option>Technology</option>
+          <option>Web Development</option>
+          <option>Programming</option>
+          <option>Career</option>
+          <option>Student Life</option>
+        </select>
+      </label>
+      <label>Cover Image URL <span class="optional">(optional)</span><input id="blogImage" type="url" placeholder="https://example.com/image.jpg"></label>
+      <label>Content<textarea id="blogContent" rows="12" minlength="30" required placeholder="Start writing your story..."></textarea></label>
+      <div class="form-actions">
+        <a href="dashboard.html" class="btn secondary">Cancel</a>
+        <button class="btn" type="submit">Publish Blog</button>
+      </div>
+    </form>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
